@@ -131,16 +131,25 @@ export function AboutSection() {
   );
 }
 
-export function CapabilitiesSection({ limit }: { limit?: number }) {
+export function CapabilitiesSection({
+  limit,
+  showHeader,
+}: {
+  limit?: number;
+  showHeader?: boolean;
+}) {
   const items = limit ? SERVICES.slice(0, limit) : SERVICES;
   return (
     <Section tone="soft">
       <div className="container-x">
-        {/* <SectionHeader
-          eyebrow="Core Capabilities"
-          title="Comprehensive Solutions for Government & Enterprise"
-          intro="From security and protective services to specialized equipment, vehicles and project delivery — providing integrated solutions for complex operational requirements."
-        /> */}
+        {showHeader && (
+          <SectionHeader
+            eyebrow="Core Capabilities"
+            title="Comprehensive Solutions for Government & Enterprise"
+            intro="From security and protective services to specialized equipment, vehicles and project delivery — providing integrated solutions for complex operational requirements."
+          />
+        )}
+
         <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {items.map((s, i) => (
             <ServiceCard key={s.slug} {...s} index={i} />

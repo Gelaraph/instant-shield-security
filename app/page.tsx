@@ -25,7 +25,7 @@ export default function Home() {
       <Hero />
       <TrustStrip />
       <AboutSection />
-      <CapabilitiesSection limit={6} />
+      <CapabilitiesSection limit={6} showHeader={true} />
       <ImageCarousel items={CAROUSEL_GALLERY_ITEMS} />
       <QualityPolicySection />
       <IndustriesSection />
@@ -52,7 +52,7 @@ export default function Home() {
         </div>
       </Section>
       <CTASection />
-      <GalleryMosaic />
+      {/* <GalleryMosaic /> */}
     </>
   );
 }

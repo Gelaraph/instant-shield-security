@@ -11,17 +11,17 @@ const base =
 
 export const btnGold = cn(
   base,
-  "bg-gold-gradient text-navy shadow-[0_10px_30px_-16px_oklch(0.735_0.128_74/0.9)] hover:bg-none hover:bg-navy hover:text-gold hover:ring-1 hover:ring-gold",
+  "bg-gold-gradient text-navy! shadow-[0_10px_30px_-16px_oklch(0.735_0.128_74/0.9)] hover:bg-none hover:bg-navy hover:text-gold! hover:ring-1 hover:ring-gold",
 );
 
 export const btnOutline = cn(
   base,
-  "border border-white/35 bg-transparent text-white hover:border-gold hover:text-gold",
+  "border border-white/35 bg-transparent text-white! hover:border-gold! hover:text-gold!",
 );
 
 export const btnOutlineDark = cn(
   base,
-  "border border-navy/25 bg-transparent text-navy hover:border-gold hover:text-gold",
+  "border border-navy/25 bg-transparent text-navy! hover:border-gold! hover:text-gold!",
 );
 
 export function LinkButton({

@@ -77,7 +77,7 @@ export function Footer() {
                 <a
                   key={i}
                   href="#"
-                  className="w-10 h-10 flex items-center justify-center border border-white/10 text-ivory/60 hover:border-gold hover:text-gold-light transition-colors duration-300"
+                  className="w-10 h-10 flex items-center justify-center border border-white/10 text-white/60! hover:border-gold! hover:text-gold-light! transition-colors duration-300"
                   aria-label="Social link"
                 >
                   <Icon className="w-4 h-4" />
@@ -137,7 +137,7 @@ export function Footer() {
                     <a
                       key={phone}
                       href={`tel:${phone.replace(/\s/g, "")}`}
-                      className="block text-sm text-white/60 transition-colors hover:text-gold"
+                      className="block text-sm text-white/60! transition-colors hover:text-gold!"
                     >
                       {phone}
                     </a>
@@ -159,13 +159,13 @@ export function Footer() {
           <div className="flex flex-wrap gap-x-6 gap-y-2">
             <Link
               href="/privacy-policy"
-              className="transition-colors hover:text-gold"
+              className="transition-colors hover:text-gold! text-white/60!"
             >
               Privacy Policy
             </Link>
             <Link
               href="/terms-of-service"
-              className="transition-colors hover:text-gold"
+              className="transition-colors hover:text-gold! text-white/60!"
             >
               Terms of Service
             </Link>
@@ -206,7 +206,7 @@ function FooterLink({
     <li>
       <Link
         href={to}
-        className="text-sm text-white/60 transition-colors hover:text-gold"
+        className="text-sm text-white/60! transition-colors hover:text-gold!"
       >
         {children}
       </Link>

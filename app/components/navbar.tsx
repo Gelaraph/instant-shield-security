@@ -63,8 +63,10 @@ export function Navbar() {
                   <Link
                     key={item.to}
                     href={item.to}
-                    className={`rounded-md px-3 py-2 text-[0.82rem] font-medium transition-colors ${
-                      isActive ? "text-gold" : "text-white/75 hover:text-gold"
+                    className={`rounded-md px-3 py-2 text-[0.92rem] font-bold transition-colors ${
+                      isActive
+                        ? "text-gold!"
+                        : "text-white/75! hover:text-gold!"
                     }`}
                   >
                     {item.label}
@@ -86,7 +88,7 @@ export function Navbar() {
               onClick={() => setOpen((v) => !v)}
               aria-expanded={open}
               aria-label={open ? "Close menu" : "Open menu"}
-              className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-md border border-white/20 text-white transition-colors hover:border-gold hover:text-gold xl:hidden"
+              className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-md border border-white/20 text-white! transition-colors hover:border-gold! hover:text-gold! xl:hidden"
             >
               {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
             </button>
@@ -113,7 +115,7 @@ export function Navbar() {
                 href={item.to}
                 onClick={handleNavClick}
                 className={`border-b border-white/5 py-3.5 text-sm font-medium transition-colors ${
-                  isActive ? "text-gold" : "text-white/80 hover:text-gold"
+                  isActive ? "text-gold!" : "text-white/80! hover:text-gold!"
                 }`}
               >
                 {item.label}
