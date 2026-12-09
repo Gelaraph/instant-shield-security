@@ -1,10 +1,10 @@
+"use client";
 import { ArrowRight, ExternalLink } from "lucide-react";
 import { useSuspenseQuery } from "@tanstack/react-query";
 import { NEWS_PUBLISHERS, type NewsItem } from "@/lib/news/news-sources";
 import { Section, SectionHeader } from "../primitives";
-
 import Link from "next/link";
-import { newsQueryOptions } from "@/lib/news/news.queries";
+import { newsQueryOptions } from "@/lib/news/news.client";
 
 function formatPublishedDate(value: string | null) {
   if (!value) return "Latest";

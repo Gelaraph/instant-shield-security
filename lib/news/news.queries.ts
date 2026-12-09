@@ -1,17 +1,9 @@
 import { queryOptions } from "@tanstack/react-query";
-import { NewsFeedData } from "./news-sources";
+import { getNewsFeed } from "./news.server";
 
-export const newsQueryOptions = () =>
+export const newsServerQueryOptions = () =>
   queryOptions({
     queryKey: ["publisher-news"],
-    queryFn: async () => {
-      const response = await fetch("/api/news");
-
-      if (!response.ok) {
-        throw new Error("Failed to fetch news");
-      }
-
-      return response.json() as Promise<NewsFeedData>;
-    },
+    queryFn: getNewsFeed,
     staleTime: 5 * 60 * 1000,
   });

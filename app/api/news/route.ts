@@ -6,7 +6,9 @@ export async function GET() {
     const data = await getNewsFeed();
 
     return NextResponse.json(data);
-  } catch {
+  } catch (error) {
+    console.error("News API error:", error);
+
     return NextResponse.json(
       { error: "Failed to fetch news" },
       { status: 500 },
