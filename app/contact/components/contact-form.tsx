@@ -4,7 +4,7 @@ import { Send } from "lucide-react";
 import { toast } from "sonner";
 import { cn } from "@/lib/utils";
 import { SERVICES } from "@/lib/site-content";
-import { btnGold } from "../../components/primitives";
+import { btnGold } from "../../../components/primitives";
 
 const fieldStyles =
   "w-full rounded-md border border-border bg-background px-4 py-3 text-sm text-navy outline-none transition-colors placeholder:text-slate/60 focus:border-gold focus:ring-2 focus:ring-gold/25";

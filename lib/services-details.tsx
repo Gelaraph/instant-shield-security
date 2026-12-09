@@ -192,61 +192,6 @@ export const SERVICE_DETAILS: ServiceDetail[] = [
     ],
   },
   {
-    slug: "head-gear",
-    title: "Head Gear",
-    eyebrow: "Military & Protective Head Gear",
-    intro:
-      "A range of military, tactical and protective head gear designed to provide comfort, protection and a professional appearance across demanding operational environments.",
-
-    overview:
-      "Instant Shield supplies military and tactical head gear for security organizations, government institutions, corporate clients and other operational teams. Our range includes standard and customized options designed to meet different environmental, functional and organizational requirements.",
-
-    approach: [
-      "Head gears are selected according to operational requirements and intended use.",
-      "Multiple materials, colors and camouflage patterns available.",
-      "Sizing and customization options available for organizational requirements.",
-      "Quality checks conducted to ensure consistency before delivery.",
-    ],
-    benefits: [
-      "Suitable for military, security and tactical applications",
-      "Multiple styles, colors and camouflage options",
-      "Customizable for organizational requirements",
-      "Available for individual and bulk procurement",
-    ],
-    product_details: [
-      {
-        name: "Beret / BDU Cap",
-      },
-      {
-        name: "Baseball Cap",
-      },
-      {
-        name: "Officer Cap",
-      },
-      {
-        name: "Bonnie Hat",
-      },
-      {
-        name: "Scarf",
-      },
-    ],
-    related: ["military-apparel-supplies", "armour-gear", "anti-riot-gear"],
-    images: [
-      {
-        src: "/assets/images/apparel/headgear-01.png",
-        alt: "Security personnel providing site protection",
-      },
-      {
-        src: "/assets/images/apparel/headgear-02.png",
-        alt: "Security personnel managing access control",
-      },
-      {
-        src: "/assets/images/apparel/headgear-03.png",
-        alt: "Security personnel conducting a site patrol",
-      },
-    ],
-  },
-  {
     slug: "armour-gear",
     title: "Armour Gear",
     eyebrow: "Ballistic & Protective Equipment",
@@ -394,6 +339,354 @@ export const SERVICE_DETAILS: ServiceDetail[] = [
       },
       {
         src: "/assets/images/apparel/amorgear-06.png",
+        alt: "Security personnel conducting a site patrol",
+      },
+    ],
+  },
+
+  {
+    slug: "specialist-equipment",
+    title: "Specialist Equipment",
+    eyebrow: "Military & Civilian Airborne Equipment",
+    intro:
+      "Specialized airborne and parachute equipment designed to support military, security, training, emergency response and authorized civilian aviation operations.",
+
+    overview:
+      "Instant Shield supplies specialist equipment, including parachute systems, deployment accessories, harnesses and associated airborne equipment for military, government, security, institutional and authorized civilian users. Our range includes equipment sourced to defined technical specifications, operational requirements and applicable safety standards.",
+
+    approach: [
+      "Equipment sourced according to defined technical and operational specifications.",
+      "Material options selected based on strength, durability, weight and environmental requirements.",
+      "Multiple configurations and sizes available depending on equipment type and intended application.",
+      "Options suitable for military, civilian, training and emergency response applications.",
+      "Bulk supply and organizational procurement options available.",
+    ],
+
+    benefits: [
+      "Specialist airborne and parachute equipment solutions",
+      "Multiple material types and equipment configurations",
+      "Options for military and authorized civilian applications",
+      "Equipment sourced to specified operational requirements",
+      "Suitable for institutional and bulk procurement",
+    ],
+
+    related: [
+      "head-gear",
+      "military-apparel-supplies",
+      "outdoor-gears-accessories",
+    ],
+
+    images: [
+      {
+        src: "/assets/images/specialist/parachute-01.png",
+        alt: "Professional parachute canopy, harness and packed rig arranged for equipment inspection",
+      },
+      {
+        src: "/assets/images/specialist/parachute-02.png",
+        alt: "Military and civilian airborne parachute system with deployment accessories",
+      },
+    ],
+
+    product_details: [
+      {
+        name: "Parachute System",
+        material:
+          "Canopy: High-tenacity nylon or ripstop nylon fabric. Suspension lines: High-strength nylon or polyester. Harness: Reinforced nylon webbing or other approved load-bearing materials.",
+        weight: "Varies according to system type and configuration",
+        function:
+          "Designed for controlled descent and airborne personnel or equipment deployment.",
+        size: "Available in different canopy sizes and configurations according to manufacturer specifications.",
+        color: "White / Olive Green / Camouflage / Other specified colours",
+        application:
+          "Military airborne operations / Civilian parachuting / Training / Authorized aviation applications",
+        temperature_scale:
+          "Dependent on manufacturer specifications and approved operating conditions.",
+        packing:
+          "Supplied in manufacturer-approved packing bags or protective storage containers.",
+        design:
+          "System type, load rating, deployment configuration and compatibility subject to manufacturer specifications and intended application.",
+      },
+      {
+        name: "Parachute Harness",
+        material:
+          "High-strength nylon webbing, reinforced polyester fabric, approved metal alloy buckles and load-bearing hardware.",
+        weight: "Varies according to size and configuration",
+        function:
+          "Provides a secure support and attachment interface within compatible parachute systems.",
+        size: "Multiple sizes and adjustable configurations available.",
+        color: "Black / Olive Green / Camouflage",
+        application:
+          "Military airborne equipment / Civilian parachuting / Training systems",
+        packing: "Individually packed in protective storage bags.",
+      },
+      {
+        name: "Parachute Accessories",
+        material:
+          "Nylon fabric, polyester webbing, reinforced stitching, corrosion-resistant metal components and other manufacturer-approved materials.",
+        weight: "Varies by accessory type",
+        function:
+          "Supports the storage, handling, inspection and maintenance of compatible parachute equipment.",
+        size: "Available in different sizes and configurations.",
+        color: "Black / Olive Green / Camouflage / As specified",
+        application:
+          "Military / Civilian aviation / Training / Equipment maintenance",
+        packing: "Packed individually or in sets depending on accessory type.",
+      },
+    ],
+  },
+  {
+    slug: "outdoor-gears-accessories",
+    title: "Outdoor Gears & Accessories",
+    eyebrow: "Outdoor & Field Equipment",
+    intro:
+      "Practical outdoor and field equipment designed to support personnel during extended outdoor operations, expeditions, training and challenging environmental conditions.",
+
+    overview:
+      "Instant Shield supplies outdoor equipment and accessories for military, security, government, corporate and other authorized users. Our range includes sleeping bags, tents, camping equipment and other field accessories designed to support accommodation, mobility and basic operational needs in outdoor environments.",
+
+    approach: [
+      "Equipment selected according to environmental and operational requirements.",
+      "Durable products suitable for outdoor and field conditions.",
+      "Multiple sizes, capacities and configurations available.",
+      "Equipment options suitable for individual and group deployments.",
+      "Bulk supply and organizational procurement options available.",
+    ],
+
+    benefits: [
+      "Equipment suitable for extended outdoor operations",
+      "Range of camping and field accommodation solutions",
+      "Multiple sizes and configurations available",
+      "Designed for practical field use",
+      "Suitable for individual, institutional and bulk procurement",
+    ],
+    related: ["head-gear", "military-apparel-supplies", "military-backpacks"],
+    images: [
+      {
+        src: "/assets/images/apparel/outdoor-01.png",
+        alt: "Security personnel providing site protection",
+      },
+      {
+        src: "/assets/images/apparel/outdoor-02.png",
+        alt: "Security personnel managing access control",
+      },
+      {
+        src: "/assets/images/apparel/outdoor-03.png",
+        alt: "Security personnel conducting a site patrol",
+      },
+      {
+        src: "/assets/images/apparel/outdoor-04.png",
+        alt: "Security personnel providing site protection",
+      },
+      {
+        src: "/assets/images/apparel/outdoor-05.png",
+        alt: "Security personnel managing access control",
+      },
+      {
+        src: "/assets/images/apparel/outdoor-06.png",
+        alt: "Security personnel conducting a site patrol",
+      },
+      {
+        src: "/assets/images/apparel/outdoor-07.png",
+        alt: "Security personnel managing access control",
+      },
+      {
+        src: "/assets/images/apparel/outdoor-08.png",
+        alt: "Security personnel conducting a site patrol",
+      },
+    ],
+    product_details: [
+      {
+        name: "Sleeping Bag",
+        material:
+          "Outshell material: 210T polyester fabric, Lining material:  210T polyesterponge fabric, Filing material: Polyester Fiber",
+        weight: "1-3kg",
+        function: "Waterproof / anti-mildew / anti-allergic material",
+        size: "185cm(Medium) / 200cm(Large)",
+        color: "Solid / camouflaget",
+        application: "Disaster / emergency, shelter / outdoor living",
+        temperature_scale: "15degree / +20 degrees",
+        packing: "1pcs in a pp bag and a pouch 6pcs in a carton",
+        meast: "605037cm",
+      },
+      {
+        name: "Individual tent",
+        material:
+          "Cover fabric: 100% nylon / polyester, Floor fabric: 200g/m2 PE, Net: Polyester, Frame: Fiber or aluminum, Parts: Pegs and ropes",
+        size: "L:2M W:1M H:2M",
+        color: "Solid/Camouflage",
+        function: "Waterproof and flame retardant",
+        application: "Disaster / emergency, shelter / outdoor living",
+        packing: "1pcs in a carrying bag 6pcs in a carton",
+      },
+      {
+        name: "Military tent",
+        material: "100% polyester/cotton canvas",
+        color: "Solid/Camouflage",
+        capacity: "10/20/30/50/100persons",
+        function: "waterproof and flame retardant",
+        application: "Disaster / emergency, shelter / outdoor living",
+      },
+      {
+        name: "Military Camping Bed",
+        material:
+          "Fabric: 600D polyester with coating PVC, Tube: Steel/aluminum",
+        thickness: "0.8mm",
+        size: "1906242cm",
+        weight: "4.8kg/pcs",
+        application: "Disaster / emergency, shelter / outdoor living",
+      },
+      {
+        name: "Sleeping Mat",
+        material: "210T composite PVC fabric",
+        size: "190703cm/customized",
+        color: "Solid/Camouflaget",
+        function: "Wterproof",
+        application: "Camping/hiking",
+      },
+      {
+        name: "Camping Hammock",
+        material: "Nylon / polyester / cotton canvas",
+        size: "Customized",
+        color: "Solid/Camouflage",
+        function: "Waterproof",
+        application: "Camping/hiking",
+        packing: "1pcs in a pouch 6pcs in a carton",
+      },
+      {
+        name: "Ghillie Suit",
+        material: "100% polyester",
+        color: "Solid/Camouflage",
+        function:
+          "Waterproof / UV protector / IR resistant/anti-thermal/radar resistant",
+        application: "Military use/hunting/camping/decoration",
+        packing: "1pcs in a pouch",
+      },
+      {
+        name: "Camouflage Net",
+        material: "210T polyester",
+        size: "3*6m",
+        color: "Solid/Camouflage",
+        function:
+          "Waterproof / UV protector / IR resistant/anti-thermal/radar resistant",
+        application: "Military use/hunting/camping/decoration",
+        packing: "1 pcs in a pouch",
+      },
+      {
+        name: "Police Duty Belt",
+        material: "Plastic",
+      },
+      {
+        name: "Elbow pad $ Knee pad",
+        material: "600D Polyester, PVC cap, EVA foam, Neoprene, or custom",
+        color:
+          "Available colors Different colors, other OEM colors can as your request Certifications CE;TUV",
+      },
+      {
+        name: "Ammo Box",
+      },
+      {
+        name: "Army Knee Pads",
+        material: "600D Polyester fabric, PVC shell, EVA foam, or custom ",
+        feature: "Logo: As for your request",
+        size: "One size fits most",
+        packing: "Header card + PE bag, Mesh bag + Header card",
+      },
+      {
+        name: "Folding Shovel",
+        material: "Steel/aluminum",
+        fabric_weight: "",
+        feature: "Smooth appearance/multipurpose",
+        size: "Unfolded L 103W14.8cm , folded 2414.8cm",
+        color: "Black/golden",
+        weight: "992g",
+        application: "Army / hunting / hiking / outdoor",
+        packing: "1pcs in a pouch and a box",
+      },
+      {
+        name: "Army Water Bottle",
+        material: "Aluminum Plastic",
+        color: "Cover Color: Armry Green, Black, Khaki, Camouflage",
+        cover: "Polyester, Nylon",
+        capacity: "0.75L - 1L",
+      },
+      {
+        name: "BELT-Tactical Belt",
+        material:
+          "Alloy / Iron / Brass / Zinc Alloy / Stainless Steel / Aluminum,",
+        size: "Normal 5.5cm length/ 3.5cm width/ 1cm thickness or can be adjustable as yours",
+        color:
+          "Any Belt Buckles color as your requirement(various colors options)",
+        protection_level: "",
+        brand: "Customized",
+        gender: "male",
+        style: "Cassual / Fashion",
+        moq: "Customized 1000PCS",
+      },
+      {
+        name: "Gun Sling",
+        material: "NYLON / POLYESTER / PP",
+        brand: "Customized",
+        feature:
+          "Different choice for width and colors, 2*-wide webbing Black metal snapp hooks Adjustable elastic strap Quick-release buckle",
+        gender: "Male",
+        color:
+          "Any Belt Buckles color as your requirement(various colors options)",
+        style: "Casual / Fashion",
+        buckle: "POM",
+      },
+    ],
+  },
+  {
+    slug: "head-gear",
+    title: "Head Gear",
+    eyebrow: "Military & Protective Head Gear",
+    intro:
+      "A range of military, tactical and protective head gear designed to provide comfort, protection and a professional appearance across demanding operational environments.",
+
+    overview:
+      "Instant Shield supplies military and tactical head gear for security organizations, government institutions, corporate clients and other operational teams. Our range includes standard and customized options designed to meet different environmental, functional and organizational requirements.",
+
+    approach: [
+      "Head gears are selected according to operational requirements and intended use.",
+      "Multiple materials, colors and camouflage patterns available.",
+      "Sizing and customization options available for organizational requirements.",
+      "Quality checks conducted to ensure consistency before delivery.",
+    ],
+    benefits: [
+      "Suitable for military, security and tactical applications",
+      "Multiple styles, colors and camouflage options",
+      "Customizable for organizational requirements",
+      "Available for individual and bulk procurement",
+    ],
+    product_details: [
+      {
+        name: "Beret / BDU Cap",
+      },
+      {
+        name: "Baseball Cap",
+      },
+      {
+        name: "Officer Cap",
+      },
+      {
+        name: "Bonnie Hat",
+      },
+      {
+        name: "Scarf",
+      },
+    ],
+    related: ["military-apparel-supplies", "armour-gear", "anti-riot-gear"],
+    images: [
+      {
+        src: "/assets/images/apparel/headgear-01.png",
+        alt: "Security personnel providing site protection",
+      },
+      {
+        src: "/assets/images/apparel/headgear-02.png",
+        alt: "Security personnel managing access control",
+      },
+      {
+        src: "/assets/images/apparel/headgear-03.png",
         alt: "Security personnel conducting a site patrol",
       },
     ],
@@ -697,208 +990,7 @@ export const SERVICE_DETAILS: ServiceDetail[] = [
       },
     ],
   },
-  {
-    slug: "outdoor-gears-accessories",
-    title: "Outdoor Gears & Accessories",
-    eyebrow: "Outdoor & Field Equipment",
-    intro:
-      "Practical outdoor and field equipment designed to support personnel during extended outdoor operations, expeditions, training and challenging environmental conditions.",
 
-    overview:
-      "Instant Shield supplies outdoor equipment and accessories for military, security, government, corporate and other authorized users. Our range includes sleeping bags, tents, camping equipment and other field accessories designed to support accommodation, mobility and basic operational needs in outdoor environments.",
-
-    approach: [
-      "Equipment selected according to environmental and operational requirements.",
-      "Durable products suitable for outdoor and field conditions.",
-      "Multiple sizes, capacities and configurations available.",
-      "Equipment options suitable for individual and group deployments.",
-      "Bulk supply and organizational procurement options available.",
-    ],
-
-    benefits: [
-      "Equipment suitable for extended outdoor operations",
-      "Range of camping and field accommodation solutions",
-      "Multiple sizes and configurations available",
-      "Designed for practical field use",
-      "Suitable for individual, institutional and bulk procurement",
-    ],
-    related: ["head-gear", "military-apparel-supplies", "military-backpacks"],
-    images: [
-      {
-        src: "/assets/images/apparel/outdoor-01.png",
-        alt: "Security personnel providing site protection",
-      },
-      {
-        src: "/assets/images/apparel/outdoor-02.png",
-        alt: "Security personnel managing access control",
-      },
-      {
-        src: "/assets/images/apparel/outdoor-03.png",
-        alt: "Security personnel conducting a site patrol",
-      },
-      {
-        src: "/assets/images/apparel/outdoor-04.png",
-        alt: "Security personnel providing site protection",
-      },
-      {
-        src: "/assets/images/apparel/outdoor-05.png",
-        alt: "Security personnel managing access control",
-      },
-      {
-        src: "/assets/images/apparel/outdoor-06.png",
-        alt: "Security personnel conducting a site patrol",
-      },
-      {
-        src: "/assets/images/apparel/outdoor-07.png",
-        alt: "Security personnel managing access control",
-      },
-      {
-        src: "/assets/images/apparel/outdoor-08.png",
-        alt: "Security personnel conducting a site patrol",
-      },
-    ],
-    product_details: [
-      {
-        name: "Sleeping Bag",
-        material:
-          "Outshell material: 210T polyester fabric, Lining material:  210T polyesterponge fabric, Filing material: Polyester Fiber",
-        weight: "1-3kg",
-        function: "Waterproof / anti-mildew / anti-allergic material",
-        size: "185cm(Medium) / 200cm(Large)",
-        color: "Solid / camouflaget",
-        application: "Disaster / emergency, shelter / outdoor living",
-        temperature_scale: "15degree / +20 degrees",
-        packing: "1pcs in a pp bag and a pouch 6pcs in a carton",
-        meast: "605037cm",
-      },
-      {
-        name: "Individual tent",
-        material:
-          "Cover fabric: 100% nylon / polyester, Floor fabric: 200g/m2 PE, Net: Polyester, Frame: Fiber or aluminum, Parts: Pegs and ropes",
-        size: "L:2M W:1M H:2M",
-        color: "Solid/Camouflage",
-        function: "Waterproof and flame retardant",
-        application: "Disaster / emergency, shelter / outdoor living",
-        packing: "1pcs in a carrying bag 6pcs in a carton",
-      },
-      {
-        name: "Military tent",
-        material: "100% polyester/cotton canvas",
-        color: "Solid/Camouflage",
-        capacity: "10/20/30/50/100persons",
-        function: "waterproof and flame retardant",
-        application: "Disaster / emergency, shelter / outdoor living",
-      },
-      {
-        name: "Military Camping Bed",
-        material:
-          "Fabric: 600D polyester with coating PVC, Tube: Steel/aluminum",
-        thickness: "0.8mm",
-        size: "1906242cm",
-        weight: "4.8kg/pcs",
-        application: "Disaster / emergency, shelter / outdoor living",
-      },
-      {
-        name: "Sleeping Mat",
-        material: "210T composite PVC fabric",
-        size: "190703cm/customized",
-        color: "Solid/Camouflaget",
-        function: "Wterproof",
-        application: "Camping/hiking",
-      },
-      {
-        name: "Camping Hammock",
-        material: "Nylon / polyester / cotton canvas",
-        size: "Customized",
-        color: "Solid/Camouflage",
-        function: "Waterproof",
-        application: "Camping/hiking",
-        packing: "1pcs in a pouch 6pcs in a carton",
-      },
-      {
-        name: "Ghillie Suit",
-        material: "100% polyester",
-        color: "Solid/Camouflage",
-        function:
-          "Waterproof / UV protector / IR resistant/anti-thermal/radar resistant",
-        application: "Military use/hunting/camping/decoration",
-        packing: "1pcs in a pouch",
-      },
-      {
-        name: "Camouflage Net",
-        material: "210T polyester",
-        size: "3*6m",
-        color: "Solid/Camouflage",
-        function:
-          "Waterproof / UV protector / IR resistant/anti-thermal/radar resistant",
-        application: "Military use/hunting/camping/decoration",
-        packing: "1 pcs in a pouch",
-      },
-      {
-        name: "Police Duty Belt",
-        material: "Plastic",
-      },
-      {
-        name: "Elbow pad $ Knee pad",
-        material: "600D Polyester, PVC cap, EVA foam, Neoprene, or custom",
-        color:
-          "Available colors Different colors, other OEM colors can as your request Certifications CE;TUV",
-      },
-      {
-        name: "Ammo Box",
-      },
-      {
-        name: "Army Knee Pads",
-        material: "600D Polyester fabric, PVC shell, EVA foam, or custom ",
-        feature: "Logo: As for your request",
-        size: "One size fits most",
-        packing: "Header card + PE bag, Mesh bag + Header card",
-      },
-      {
-        name: "Folding Shovel",
-        material: "Steel/aluminum",
-        fabric_weight: "",
-        feature: "Smooth appearance/multipurpose",
-        size: "Unfolded L 103W14.8cm , folded 2414.8cm",
-        color: "Black/golden",
-        weight: "992g",
-        application: "Army / hunting / hiking / outdoor",
-        packing: "1pcs in a pouch and a box",
-      },
-      {
-        name: "Army Water Bottle",
-        material: "Aluminum Plastic",
-        color: "Cover Color: Armry Green, Black, Khaki, Camouflage",
-        cover: "Polyester, Nylon",
-        capacity: "0.75L - 1L",
-      },
-      {
-        name: "BELT-Tactical Belt",
-        material:
-          "Alloy / Iron / Brass / Zinc Alloy / Stainless Steel / Aluminum,",
-        size: "Normal 5.5cm length/ 3.5cm width/ 1cm thickness or can be adjustable as yours",
-        color:
-          "Any Belt Buckles color as your requirement(various colors options)",
-        protection_level: "",
-        brand: "Customized",
-        gender: "male",
-        style: "Cassual / Fashion",
-        moq: "Customized 1000PCS",
-      },
-      {
-        name: "Gun Sling",
-        material: "NYLON / POLYESTER / PP",
-        brand: "Customized",
-        feature:
-          "Different choice for width and colors, 2*-wide webbing Black metal snapp hooks Adjustable elastic strap Quick-release buckle",
-        gender: "Male",
-        color:
-          "Any Belt Buckles color as your requirement(various colors options)",
-        style: "Casual / Fashion",
-        buckle: "POM",
-      },
-    ],
-  },
   {
     slug: "vehicles",
     title: "Vehicles",

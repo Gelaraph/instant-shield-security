@@ -1,18 +1,17 @@
-import { Hero } from "./components/home/hero";
+"use client";
+import { Hero } from "../components/home/hero";
 import {
   AboutSection,
-  CapabilitiesSection,
+  ClientLogoSlider,
   CTASection,
-  IndustriesSection,
+  EmergencyAwarenessSection,
+  ProductShowcaseSection,
   QualityPolicySection,
-  TrustStrip,
-} from "./components/home/sections";
-import { btnOutline, Section, SectionHeader } from "./components/primitives";
-import { ProjectTimeline } from "./components/home/project-timeline";
-import Link from "next/link";
-import { GalleryMosaic } from "./components/home/gallery-mosaic";
-import { ImageCarousel } from "./components/home/image-carousel";
+} from "../components/home/sections";
+import { ImageCarousel } from "../components/home/image-carousel";
 import { CAROUSEL_GALLERY_ITEMS } from "@/lib/gallery";
+import { NewsUpdatesSection } from "@/components/home/news-room";
+import { Suspense } from "react";
 
 const title =
   "Instant Shield Security Ltd | Security, Protection & Technical Services";
@@ -23,13 +22,14 @@ export default function Home() {
   return (
     <>
       <Hero />
-      <TrustStrip />
+      <ClientLogoSlider />
       <AboutSection />
-      <CapabilitiesSection limit={6} showHeader={true} />
+      <ProductShowcaseSection />
       <ImageCarousel items={CAROUSEL_GALLERY_ITEMS} />
       <QualityPolicySection />
-      <IndustriesSection />
-      <Section tone="dark" className="overflow-hidden">
+      <EmergencyAwarenessSection />
+      {/* <IndustriesSection /> */}
+      {/* <Section tone="dark" className="overflow-hidden">
         <div
           className="diagonal-motif absolute inset-y-0 right-0 w-1/3"
           aria-hidden="true"
@@ -50,7 +50,10 @@ export default function Home() {
             </Link>
           </div>
         </div>
-      </Section>
+      </Section> */}
+      <Suspense fallback={<div>Loading...</div>}>
+        <NewsUpdatesSection />
+      </Suspense>
       <CTASection />
       {/* <GalleryMosaic /> */}
     </>

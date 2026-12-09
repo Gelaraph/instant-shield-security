@@ -1,6 +1,6 @@
 import { Metadata } from "next";
-import { LegalBody } from "../components/legal-body";
-import { PageHeader, Section } from "../components/primitives";
+import { LegalBody } from "../../components/legal-body";
+import { PageHeader, Section } from "../../components/primitives";
 
 export const metadata: Metadata = {
   title: "Terms of Service | Instant Shield Security Ltd",

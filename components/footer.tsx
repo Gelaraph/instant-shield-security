@@ -99,7 +99,7 @@ export function Footer() {
             ))}
           </FooterCol>
 
-          <FooterCol title="Services" className="lg:col-span-3">
+          <FooterCol title="Products" className="lg:col-span-3">
             {SERVICES.slice(0, 8).map((s) => (
               <FooterLink key={s.slug} to={`/services/${s.slug}`}>
                 {s.title}

@@ -1,3 +1,14 @@
+import productUniforms from "@/public/assets/images/apparel/product-uniforms.png";
+import productParachute from "@/public/assets/images/apparel/product-airborne.png";
+import productSafety from "@/public/assets/images/apparel/product-safety.png";
+import productProtection from "@/public/assets/images/apparel/product-protection.png";
+import productHeadGears from "@/public/assets/images/apparel/product-headgear.png";
+import productAntiRiot from "@/public/assets/images/apparel/product-anti-riot.png";
+import productShoes from "@/public/assets/images/apparel/product-shoes.png";
+import productBackpacks from "@/public/assets/images/apparel/product-backpack.png";
+import productVehicles from "@/public/assets/images/apparel/product-vehicles.png";
+import productAirborne from "@/public/assets/images/apparel/product-airborne-gears.png";
+
 export const COMPANY = {
   name: "Instant Shield Security Ltd",
   short: "Instant Shield",
@@ -35,7 +46,7 @@ export const CONTACT = {
 export const NAV = [
   { label: "Home", to: "/" },
   { label: "About", to: "/about" },
-  { label: "Services", to: "/services" },
+  { label: "Products", to: "/products" },
   { label: "Projects", to: "/projects" },
   { label: "Gallery", to: "/gallery" },
 ] as const;
@@ -51,91 +62,111 @@ export const TRUST_STRIP = [
 
 export const RESOURCES = [
   {
-    title: "Infrastructure",
-    body: "Operational facilities and material resources positioned to support deployment and delivery.",
+    title: "Responsive Delivery",
+    body: "Coordinated order processing and logistics, planned around agreed requirements and timelines.",
   },
   {
-    title: "Certified Personnel",
-    body: "Skilled, certified staff across administrative, technical and field functions.",
+    title: "One Sourcing Partner",
+    body: "Equipment, apparel and protective supplies brought together through one procurement relationship.",
   },
   {
-    title: "Technical Know-How",
-    body: "Applied engineering, procurement and operational expertise built through practice.",
+    title: "Modern Solutions",
+    body: "Products and sourcing approaches selected to keep pace with evolving operational needs.",
   },
   {
-    title: "Financial Capacity",
-    body: "Established financing arrangements that support contract execution.",
-  },
-  {
-    title: "Quality Management",
-    body: "Documented quality policy and objectives guiding every engagement.",
+    title: "Customization Options",
+    body: "Fabric, materials, colours and product details can be discussed around each client brief.",
   },
   {
     title: "Operational Experience",
     body: "Teams that have worked together long enough to guarantee fluidity of operation.",
+  },
+  {
+    title: "Security Consultancy",
+    body: "Advisory services to help clients define operational requirements and sourcing specifications.",
   },
 ];
 
 export const SERVICES = [
   {
     slug: "military-apparel-supplies",
-    title: "Military Apparel Supplies",
+    title: "Military Apparel & Uniforms",
     icon: "ShieldCheck",
     body: "Professional military and tactical apparel supplied to meet operational requirements, environmental conditions and organizational specifications, with options for standardized or customized designs.",
-  },
-  {
-    slug: "head-gear",
-    title: "Head Gear",
-    icon: "Shield",
-    body: "A range of military, tactical and protective head gear designed to provide comfort, protection and a professional appearance across demanding operational environments.",
+    image: productUniforms,
+    alt: "A range of military uniforms and duty clothing displayed on mannequins",
   },
   {
     slug: "armour-gear",
-    title: "Armour Gear",
+    title: "Armour / Protective Gears",
     icon: "UserCheck",
     body: "Ballistic and protective equipment designed to provide reliable protection for personnel operating in high-risk and demanding environments.",
+    image: productProtection,
+    alt: "A range of ballistic and protective gear displayed on a workbench",
   },
   {
-    slug: "anti-riot-gear",
-    title: "Anti-Riot Gear",
-    icon: "Package",
-    body: "Specialized protective equipment designed to help authorized personnel operate safely and effectively during crowd-control and public-order situations.",
-  },
-  {
-    slug: "military-shoes",
-    title: "Military Shoes",
-    icon: "Truck",
-    body: "Durable military and tactical footwear designed to provide comfort, stability and reliable performance across demanding operational environments.",
-  },
-  {
-    slug: "military-backpacks",
-    title: "Military Backpacks",
-    icon: "ClipboardList",
-    body: "Durable military and tactical backpacks designed to support personnel with reliable storage, organization and mobility in demanding operational environments.",
+    slug: "specialist-equipment",
+    title: "Specialist Equipment",
+    icon: "Shield",
+    body: "Specialist equipment, including parachute systems, sourced to defined specifications.",
+    image: productParachute,
+    alt: "Parachute canopy, harness and packed rig laid out for equipment inspection",
   },
   {
     slug: "outdoor-gears-accessories",
     title: "Outdoor Gears & Accessories",
     icon: "HardHat",
     body: "Practical outdoor and field equipment designed to support personnel during extended outdoor operations, expeditions, training and challenging environmental conditions.",
+    image: productSafety,
+    alt: "A range of outdoor and field equipment displayed on a workbench",
+  },
+  {
+    slug: "head-gear",
+    title: "Head Gear",
+    icon: "Shield",
+    body: "A range of military, tactical and protective head gear designed to provide comfort, protection and a professional appearance across demanding operational environments.",
+    image: productHeadGears,
+    alt: "Modern tactical military helmet with camouflage cover and adjustable chin strap",
+  },
+  {
+    slug: "anti-riot-gear",
+    title: "Anti-Riot Gear",
+    icon: "Package",
+    body: "Specialized protective equipment designed to help authorized personnel operate safely and effectively during crowd-control and public-order situations.",
+    image: productAntiRiot,
+    alt: "Complete anti-riot protective equipment featuring a helmet, body armour and riot shield",
+  },
+  {
+    slug: "military-shoes",
+    title: "Military Shoes",
+    icon: "Truck",
+    body: "Durable military and tactical footwear designed to provide comfort, stability and reliable performance across demanding operational environments.",
+    image: productShoes,
+    alt: "Durable military combat boots with reinforced leather construction and rugged anti-slip soles",
+  },
+  {
+    slug: "military-backpacks",
+    title: "Military Backpacks",
+    icon: "ClipboardList",
+    body: "Durable military and tactical backpacks designed to support personnel with reliable storage, organization and mobility in demanding operational environments.",
+    image: productBackpacks,
+    alt: "Military tactical backpack with camouflage fabric, multiple storage compartments and MOLLE attachment system",
   },
   {
     slug: "vehicles",
     title: "Vehicles",
     icon: "Truck",
     body: "Specialized vehicles designed to support security, transportation, logistics and operational requirements in demanding environments.",
+    image: productVehicles,
+    alt: "A fleet of specialized vehicles including armored personnel carriers and tactical transport trucks",
   },
   {
     slug: "military-civilian-airborne-gears",
     title: "Military & Civilian Airborne Gears",
     icon: "Droplets",
     body: "Specialized airborne equipment designed to support military and civilian aviation operations, airborne activities and personnel operating in demanding aerial environments.",
-  },
-  {
-    slug: "protective-gears",
-    title: "Protective Gears",
-    icon: "Wrench",
-    body: "Specialized personal protective equipment designed to help protect personnel from workplace, operational and environmental hazards across demanding working conditions.",
+    image: productAirborne,
+    alt: "A range of airborne equipment including parachutes, harnesses and safety gear for military and civilian aviation operations",
   },
 ];
 
@@ -292,5 +323,72 @@ export const LEADERSHIP = [
     name: "[Editable: Name]",
     role: "Head, Quality, Health, Safety & Environment",
     bio: "[Editable: professional biography covering HSE governance and quality assurance.]",
+  },
+];
+
+export const Clients = [
+  {
+    name: "Nigerian Police Force",
+    logo: "/assets/clients/police.jpg",
+  },
+  {
+    name: "Department of State Services (DSS)",
+    logo: "/assets/clients/dss.jpeg",
+  },
+  {
+    name: "Civil Defence Corps",
+    logo: "/assets/clients/civil-defence.jpg",
+  },
+  {
+    name: "NDLEA",
+    logo: "/assets/clients/ndlea.jpg",
+  },
+  {
+    name: "NEMA",
+    logo: "/assets/clients/nema.png",
+  },
+  {
+    name: "ONSA",
+    logo: "/assets/clients/onsa.jpg",
+  },
+  {
+    name: "NSCDC",
+    logo: "/assets/clients/nscdc.jpg",
+  },
+  {
+    name: "FRSC",
+    logo: "/assets/clients/frsc.jpg",
+  },
+  {
+    name: "Immigration Service",
+    logo: "/assets/clients/immigration.jpeg",
+  },
+  {
+    name: "NIA",
+    logo: "/assets/clients/Nigerian_National_Intelligence_Agency_crest.png",
+  },
+  {
+    name: "DIA",
+    logo: "/assets/clients/Nigerian_Defence_Intelligence_Agency_seal.png",
+  },
+  {
+    name: "Nigerian Air Force",
+    logo: "/assets/clients/Nigerian_Air_Force.png",
+  },
+  {
+    name: "Federal Fire Service",
+    logo: "/assets/clients/federal_fire_service.jpg",
+  },
+  {
+    name: "Nigerian Navy",
+    logo: "/assets/clients/Nigerian_Navy.png",
+  },
+  {
+    name: "FCT Administration",
+    logo: "/assets/clients/Emblem_of_Abuja_Federal_Capital_Territory.png",
+  },
+  {
+    name: "Nigerian Customs Service",
+    logo: "/assets/clients/nigerian_custom_service.jpg",
   },
 ];

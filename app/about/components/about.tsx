@@ -8,9 +8,9 @@ import {
   LeadershipSection,
   IndustriesSection,
   HSESection,
-} from "@/app/components/home/sections";
-import { PageHeader, Section } from "@/app/components/primitives";
-import { Reveal } from "@/app/components/reveal";
+} from "@/components/home/sections";
+import { PageHeader, Section } from "@/components/primitives";
+import { Reveal } from "@/components/reveal";
 import Image from "next/image";
 import Image22 from "@/public/assets/images/image22.jpeg";
 import Image15 from "@/public/assets/images/image15.jpeg";

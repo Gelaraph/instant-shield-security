@@ -5,10 +5,10 @@ import {
   getServiceDetail,
 } from "@/lib/services-details";
 import { notFound } from "next/navigation";
-import { PageHeader } from "@/app/components/primitives";
-import { Reveal } from "@/app/components/reveal";
+import { PageHeader } from "@/components/primitives";
+import { Reveal } from "@/components/reveal";
 import { ArrowLeft, ArrowRight, Check } from "lucide-react";
-import { CTASection } from "@/app/components/home/sections";
+import { CTASection } from "@/components/home/sections";
 import Image from "next/image";
 
 export async function generateMetadata({
@@ -90,11 +90,11 @@ export default async function ServiceDetailPage({
         <div className="container-x">
           <Reveal>
             <Link
-              href="/services"
+              href="/products"
               className="group inline-flex items-center gap-2 text-[0.78rem] font-semibold uppercase tracking-[0.16em] text-navy"
             >
               <ArrowLeft className="h-3.5 w-3.5 text-gold transition-transform group-hover:-translate-x-1" />
-              All services
+              All products
             </Link>
           </Reveal>
 
@@ -236,13 +236,13 @@ export default async function ServiceDetailPage({
             <aside className="lg:sticky lg:top-28 lg:self-start">
               <Reveal className="rounded-2xl border border-border bg-soft p-7">
                 <h2 className="text-[0.72rem] font-bold uppercase tracking-[0.2em] text-gold">
-                  Related Capabilities
+                  Related Products
                 </h2>
                 <ul className="mt-5 space-y-3">
                   {related.map((r) => (
                     <li key={r.slug}>
                       <Link
-                        href={`/services/${r.slug}`}
+                        href={`/products/${r.slug}`}
                         className="group flex items-start justify-between gap-3 rounded-xl border border-border bg-card px-4 py-3 transition-colors hover:border-gold/50"
                       >
                         <span className="text-sm font-semibold text-navy">

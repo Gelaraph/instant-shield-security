@@ -1,8 +1,8 @@
 import { Metadata } from "next";
 import { GALLERY_ITEMS } from "@/lib/gallery";
-import { PageHeader, Section } from "../components/primitives";
-import { CTASection } from "../components/home/sections";
-import { MosaicGallery } from "../components/home/gallery-mosaic";
+import { PageHeader, Section } from "../../components/primitives";
+import { CTASection } from "../../components/home/sections";
+import { MosaicGallery } from "../../components/home/gallery-mosaic";
 
 export const metadata: Metadata = {
   title: "Gallery | Instant Shield Security Ltd",

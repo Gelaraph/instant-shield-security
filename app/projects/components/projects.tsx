@@ -1,13 +1,6 @@
-import { ProjectTimeline } from "@/app/components/home/project-timeline";
-import {
-  CTASection,
-  ExecutionModelSection,
-} from "@/app/components/home/sections";
-import {
-  PageHeader,
-  Section,
-  SectionHeader,
-} from "@/app/components/primitives";
+import { ProjectTimeline } from "@/components/home/project-timeline";
+import { CTASection, ExecutionModelSection } from "@/components/home/sections";
+import { PageHeader, Section, SectionHeader } from "@/components/primitives";
 
 const ProjectsPage = () => {
   return (

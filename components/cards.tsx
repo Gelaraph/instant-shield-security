@@ -38,7 +38,7 @@ export function ServiceCard({
       className={cn(featured && "sm:col-span-2")}
     >
       <Link
-        href={`/services/${slug}`}
+        href={`/products/${slug}`}
         className={cn(
           "group flex h-full flex-col rounded-2xl border p-7 transition-all duration-400",
           tone === "dark"

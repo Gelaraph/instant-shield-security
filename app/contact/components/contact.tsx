@@ -5,11 +5,9 @@ import {
   PageHeader,
   Section,
   SectionHeader,
-} from "../../components/primitives";
-import { Reveal } from "../../components/reveal";
+} from "../../../components/primitives";
+import { Reveal } from "../../../components/reveal";
 import { ContactForm } from "./contact-form";
-
-
 
 const ContactPage = () => {
   return (
