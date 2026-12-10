@@ -117,7 +117,7 @@ export function AboutSection() {
               <LinkButton href="/about" variant="outlineDark">
                 Company Overview
               </LinkButton>
-              <LinkButton href="/projects">Our Projects</LinkButton>
+              <LinkButton href="/products">Our Products</LinkButton>
             </div>
           </Reveal>
         </div>
@@ -450,12 +450,12 @@ export function MissionVisionSection() {
     {
       icon: Target,
       title: "Vision",
-      body: "[Editable placeholder] To be the reference partner for integrated security, technical and project services across Nigeria's public and private institutions.",
+      body: "To be the reference partner for integrated security, technical and project services across Nigeria's public and private institutions.",
     },
     {
       icon: Layers,
       title: "Mission",
-      body: "[Editable placeholder] To deliver dependable, well-supervised services through competent personnel, disciplined execution and honest client relationships.",
+      body: "To deliver dependable, well-supervised services through competent personnel, disciplined execution and honest client relationships.",
     },
     {
       icon: BadgeCheck,
@@ -465,7 +465,7 @@ export function MissionVisionSection() {
     {
       icon: ClipboardList,
       title: "Objectives",
-      body: "[Editable placeholder] Sustain quality performance on every contract, strengthen technical capacity, and continuously improve operating standards.",
+      body: "Sustain quality performance on every contract, strengthen technical capacity, and continuously improve operating standards.",
     },
   ];
   return (

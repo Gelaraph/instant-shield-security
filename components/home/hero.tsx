@@ -55,8 +55,8 @@ export function Hero() {
           </p>
 
           <div className="mt-9 flex flex-wrap gap-3">
-            <Link href="/services" className={btnGold}>
-              Explore Our Capabilities
+            <Link href="/products" className={btnGold}>
+              Explore Our Products
               <ArrowRight className="h-4 w-4" />
             </Link>
             <Link href="/contact" className={btnOutline}>

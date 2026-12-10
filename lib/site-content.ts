@@ -47,8 +47,9 @@ export const NAV = [
   { label: "Home", to: "/" },
   { label: "About", to: "/about" },
   { label: "Products", to: "/products" },
-  { label: "Projects", to: "/projects" },
+  // { label: "Projects", to: "/projects" },
   { label: "Gallery", to: "/gallery" },
+  { label: "News", to: "/news" },
 ] as const;
 
 export const TRUST_STRIP = [

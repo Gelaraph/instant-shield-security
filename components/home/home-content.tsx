@@ -32,37 +32,13 @@ export default async function HomeContent() {
       <ClientLogoSlider />
       <AboutSection />
       <ProductShowcaseSection />
-      <ImageCarousel items={CAROUSEL_GALLERY_ITEMS} />
       <QualityPolicySection />
+      <ImageCarousel items={CAROUSEL_GALLERY_ITEMS} />
       <EmergencyAwarenessSection />
-      {/* <IndustriesSection /> */}
-      {/* <Section tone="dark" className="overflow-hidden">
-        <div
-          className="diagonal-motif absolute inset-y-0 right-0 w-1/3"
-          aria-hidden="true"
-        />
-        <div className="container-x relative">
-          <SectionHeader
-            tone="dark"
-            eyebrow="Track Record"
-            title="Selected Previous Project Experience"
-            intro="A record of completed procurement, supply and distribution assignments delivered for public institutions."
-          />
-          <div className="mt-14">
-            <ProjectTimeline />
-          </div>
-          <div className="mt-12">
-            <Link href="/projects" className={btnOutline}>
-              View Full Project Record
-            </Link>
-          </div>
-        </div>
-      </Section> */}
       <HydrationBoundary state={dehydrate(queryClient)}>
         <NewsUpdatesSection />
       </HydrationBoundary>
       <CTASection />
-      {/* <GalleryMosaic /> */}
     </>
   );
 }

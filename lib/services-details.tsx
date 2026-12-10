@@ -100,7 +100,7 @@ export const SERVICE_DETAILS: ServiceDetail[] = [
         material: "Wool/polyester,",
         fabric_weight: "160-230gm",
         feature: "Water repellent, oilproof, anti fouling",
-        size: "Coustomized, frrom XS-5XL",
+        size: "Customized, from XS-5XL",
         color: "Olive green, khaki, black, coyote or camouflage.",
       },
       {
